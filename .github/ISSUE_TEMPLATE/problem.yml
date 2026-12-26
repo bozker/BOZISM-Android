@@ -1,0 +1,27 @@
+name: Report a problem
+description: Something in BOZISM for Android doesn't work as it should
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Reports here are public, so please don't include anything private.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+      placeholder: I turned the screen off and the music stopped after a few minutes.
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Your phone
+      description: Which phone, and which Android version.
+      placeholder: Samsung Galaxy S23, Android 15
+  - type: textarea
+    id: report
+    attributes:
+      label: Problem report
+      description: In BOZISM open **More**, then tap **Report a problem**. It copies a report; paste it here.
+      render: text
